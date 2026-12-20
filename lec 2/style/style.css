@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.Products {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 30px;
+}
+
+.Show {
+  width: 110px;
+  height: 40px;
+  border-radius: 88px;
+  background-color: blue;
+  color: white;
+  font-size: 15px;
+}
+.Add {
+  width: 110px;
+  height: 40px;
+  border-radius: 88px;
+  background-color: rgb(192, 216, 7);
+  color: white;
+  font-size: 15px;
+}
+.Update {
+  width: 110px;
+  height: 40px;
+  border-radius: 88px;
+  background-color: green;
+  color: white;
+  font-size: 15px;
+}
+.Delete {
+  width: 110px;
+  height: 40px;
+  border-radius: 88px;
+  background-color: rgb(255, 0, 0);
+  color: white;
+  font-size: 15px;
+}
