@@ -35,3 +35,7 @@ Open either `lec 2/index.html` or `lec 3/index.html` in a browser, click the but
 
 ## Author
 Mohamed Reda — [GitHub](https://github.com/mr6642093-hash)
+
+
+## Acknowledgement
+Built as part of my Front End learning journey with [EraaSoft](https://www.linkedin.com/company/eraasoft) — @EraaSoft
